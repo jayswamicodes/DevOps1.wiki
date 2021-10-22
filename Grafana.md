@@ -16,6 +16,6 @@ Open the browser http://$ubuntuip:3000, default credentials: admin / admin
 
 - /etc/grafana/grafana.ini : make a copy of this file and then make changes to the file
 - After making changes, restart Grafana. If that does not work stop and start the grafana service
--- systemctl restart grafana.service
+> systemctl restart grafana.service
 OR
--- systemctl stop  grafana.service / systemctl start grafana.service
+> systemctl stop  grafana.service / systemctl start grafana.service
